@@ -1,3 +1,4 @@
+import { StandingsRow } from "./components/StandingsRow";
 import { standings } from "./data/mock";
 
 function App() {
@@ -6,9 +7,7 @@ function App() {
       <h1>Matchday</h1>
       <ul>
         {standings.map((row) => (
-          <li key={row.team.id}>
-            {row.position}. {row.team.shortName} {row.points}
-          </li>
+          <StandingsRow key={row.team.id} row={row} />
         ))}
       </ul>
     </div>
